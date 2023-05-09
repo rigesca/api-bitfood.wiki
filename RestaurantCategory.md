@@ -33,7 +33,7 @@
 - Tentar alterar um registro para um nome vazio. O sistema deve apresentar mensagem de erro.
 - Tentar alterar um registro para uma categoria que já existe. O sistema deve apresentar uma mensagem de erro de duplicidade.
 
-### Exercício 1-3: Criar um endpoint que deleta uma categoria.
+## Exercício 1-3: Criar um endpoint que deleta uma categoria.
 
 **Critérios de Aceite:** 
 
@@ -44,10 +44,10 @@
 - Passar um ID valido e verificar se o registro sofre um soft-delete no banco.
 - Passar um ID invalido e verificar se o sistema apresenta mensagem de registro invalido.
 
-### Exercício 1-4: Criar um endpoint para pesquisar todos os tipos de categorias.
+## Exercício 1-4: Criar um endpoint para pesquisar todos os tipos de categorias.
 
 **Critérios de aceite:** 
-``
+
 - Criar um endpoint do tipo GET que retorne todos as categorias de categorias cadastradas no sistema.
 - O endpoint também poderá receber um parâmetro nome e trazer todas as categorias que tenham aquele padrão (busca no formato LIKE)
 
