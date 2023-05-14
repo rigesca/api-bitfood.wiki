@@ -1,5 +1,9 @@
-## Exercício 2-1: Criar um endpoint para cadastro de um restaurante.
+## Exercício 2-1: Criar a model de restaurante.
 
+**Exemplo:** Podemos imaginar o restaurante "Pizzaria 4 Sabores", com cnpj 32.488.255/0001-31, telefone (11) 2783-9635, que tem a taxa de entrega de R$ 10,00, e tem como descrição "A melhor pizza da região sul de São Paulo". As categorias que o restaurante escolheu para pertencerem foram, "Pizza" e "fast-food". 
+
+Esse registro será gerado no momento da criação do usuáio, por isso não será criado um endpoint para ele. Caso você queira, você pode aplicar os testes para a model ou colocar os testes no mesmo arquivo dos testes do usuário.
+ 
 **Atributos:** 
 * [Nome Comercial] TraidingName: string
 * [CNPJ] Cnpj: string
@@ -10,7 +14,6 @@
 
 **Critérios de aceite:** 
 
-- Deverá ser criado um endpoint do tipo POST que recebe um payload e cria um restaurante dentro do sistema.
 - O payload obrigatoriamente deve conter:
     - Nome
     - CNPJ
