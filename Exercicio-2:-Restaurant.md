@@ -6,7 +6,6 @@ Esse registro será gerado no momento da criação do usuáio, por isso não ser
  
 **Atributos:** 
 * [Nome Comercial] TraidingName: string
-* [CNPJ] Cnpj: string
 * [Descrição] Description: string
 * [Telefone Comercial] TraidingPhone: string
 * [Taxa de Entrega] DeliveryTax: number
