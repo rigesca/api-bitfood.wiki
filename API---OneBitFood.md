@@ -39,4 +39,4 @@ Para realizar um pedido o cliente deverá seguir os seguintes passos:
 Para melhorar a visualização do projeto foi pensado um diagrama do modelo de dados para facilitar a criação dos exercícios e suas soluções.
 Alguns atributos podem estar faltando porem a ideia é focar em alguns atributos chaves para execução do projeto e dos exercícios.  
 
-![Diagrama de dados OneBitFood](https://user-images.githubusercontent.com/5360344/235523120-c95d3c52-dd7f-4dc0-b213-2caba43b1c36.png)
+![Diagrama IFood (1)](https://github.com/rigesca/api-bitfood/assets/5360344/32adae2b-ea50-4597-bd06-e2670ba4d62e)
