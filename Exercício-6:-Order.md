@@ -4,7 +4,7 @@
 
 **Atributos Order:** 
 * [Id] Restaurant: Restaurant
-* [Id] Client: Client
+* [Id] User: User
 * [Status] Status: string, ('waiting' | 'accept' | 'producing' | 'finish' | 'sended' | 'received' | 'closed' | 'restaurant_canceled' | 'client_canceled')
 * [Total] Total: number
 * [Tipo de Pagamento] PaymentType: string ('credit' | 'debit' | 'pix' | 'vr')
@@ -14,7 +14,7 @@
 * [Id] Order: Order
 * [Id] Product: Product
 * [Quantidade] Quantity: number
-* [Valor] value: number
+* [Valor] Value: number
 
 **Critérios de Aceite:** 
 
